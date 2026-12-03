@@ -19,7 +19,7 @@ test("San Diego kitchen returns the canonical planning range", () => {
 test("comparisons preserve caveats and citation metadata", () => {
   assert.ok(compareMarkets({ project: "kitchen" }).length >= 5);
   const meta = methodology();
-  assert.match(meta.commercial_disclosure, /contractor-matching/i);
+  assert.equal(meta.commercial_disclosure, "Published by Renology, a home renovation and design magazine (https://www.therenology.com).");
   assert.match(meta.suggested_citation, /Renology/);
   assert.equal(meta.limitations.length, 5);
 });
