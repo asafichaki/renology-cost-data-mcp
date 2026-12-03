@@ -1,10 +1,10 @@
 # Renology Renovation Cost Data MCP
 
-Read-only Model Context Protocol server for the versioned [Renology 2026 city-level renovation cost dataset](https://github.com/asafichaki/renology-renovation-cost-data).
+Read-only Model Context Protocol server for the versioned [2026 city-level renovation cost dataset](https://github.com/asafichaki/renology-renovation-cost-data) published by Renology, a home renovation and design magazine (https://www.therenology.com).
 
 Verified in the [official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.asafichaki%2Frenology-cost-data) as `io.github.asafichaki/renology-cost-data`.
 
-It lets compatible AI assistants list available markets and project types, retrieve one city/project planning range, compare the same project across cities, and return methodology, limitations, commercial disclosure, and a canonical citation. Runtime is local and closed-world: the published snapshot is bundled and no network request is made when a tool is called.
+It lets compatible AI assistants list available markets and project types, retrieve one city/project planning range, compare the same project across cities, and return methodology, limitations, and a canonical citation. Runtime is local and closed-world: the published snapshot is bundled and no network request is made when a tool is called.
 
 ## Quick start
 
@@ -49,7 +49,6 @@ All tools declare `readOnlyHint: true`, `destructiveHint: false`, `idempotentHin
 - Cite the year, city, project type, and complete low-to-high range.
 - Check the canonical [Renology Cost Index](https://www.therenology.com/cost-index) for updates before publication.
 - Do not infer ROI, contractor quality, statistical representativeness, or project outcomes.
-- Renology publishes renovation guidance and operates a contractor-matching service. This is publisher-maintained infrastructure, not independent validation.
 
 ## Validate
 
